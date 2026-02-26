@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <title>Nielit Document</title>
+    <style>
+        .main{
+            margin: auto;
+             width: 800px; 
+           
+            background-color: whitesmoke;
+            position: relative; /* Added to position the overlay */
+            overflow: hidden; /* Ensure the background doesn't overflow the container */
+            padding: 3em;
+        }
+        .container-fluidd {
+            border: 2px solid rgb(35, 34, 34);
+            border-radius: 10px;
+        }
+
+        .background-image {
+            background: url('https://nielitaurangabad.in/uploads/school_content/admin_logo/1711004990-188794743465fbdd3e985e1!NIELIT_logo.jpg') no-repeat center center;
+            background-size: auto;
+            position: absolute; /* Position it relative to the container */
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1; /* Place it behind other content */
+            opacity: 10%;
+        }
+
+        .text-primary {
+            color: #000079 !important;
+        }
+
+        .text-danger {
+            color: red !important;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border-left: 1px solid black;
+            padding: 8px;
+            font-weight: bold;
+        }
+
+        tr {
+            border-top: 1px solid black;
+        }
+
+        .p{
+            font-weight:600;
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.3.2/html2canvas.min.js"></script>
+	<script>
+		function downloadDiv() {
+			html2canvas(document.querySelector("#my-div")).then(canvas => {
+				var link = document.createElement("a");
+				document.body.appendChild(link);
+				link.download = "my-marksheet.png";
+				link.href = canvas.toDataURL();
+				link.target = '_blank';
+				link.click();
+			});
+		}
+	</script>
+</head>
+<body>
+<div class="d-flex justify-content-center">
+    <button onclick="downloadDiv()" class='btn btn-success btn-sm text-center my-3'>Download Your Marksheet</button>
+</div>
+    <div class="main" id="my-div">
+    <div class="background-image"></div>
+    <div class="container-fluidd">
+        <h4 class="text-center m-0 p-0 text-primary mt-2 mb-2">National Institute of Electronics & Information Technology</h4>
+        <div class="d-flex justify-content-center">
+            <div class="">
+                <img src="https://nielitaurangabad.in/uploads/school_content/admin_logo/1711004990-188794743465fbdd3e985e1!NIELIT_logo.jpg" alt="" height="55px">
+            </div>
+            <div class="">
+                <h6 class="text-center m-0 p-0 text-primary mb-2">(NIELIT),Aurangabad-431004 (Maharashtra)India.</h6>
+                <p class="text-center mt-1 p h6"> ( An Autonomous Scientific Society under the Administrative Control of Ministry
+                    of Electronics & Information Technology ( MeitY ), Government of India)
+                </p>
+            </div>
+        </div>
+        <div class="d-flex justify-content-between px-3 my-2">
+            <p class="h6">Sr. No. : <span class="text-danger h6">2870</span></p>
+            <p class="h5">Semester Grade Sheet</p>
+            <p class="h6">Date : 20-12-2020</p>
+        </div>  
+
+        <div class="">
+            <table class="tbl">
+                <tr>
+                    <td class="text-primary  text-center">CANDIDATE’S NAME</td>
+                    <td class="text-primary  text-center">ROLL NO</td>
+                    <td class="text-primary  text-center">SEM</td>
+                    <td class="text-primary  text-center">MONTH</td>
+                    <td class="text-primary  text-center">YEAR</td>
+                </tr>
+                <tr>
+                    <td class="text-center ">BANAVATHU AKASH NAIK</td>
+                    <td class="text-center "> 2019/B/13</td>
+                    <td class="text-center ">FIRST</td>
+                    <td class="text-center ">DECEMBER</td>
+                    <td class="text-center ">2019</td>
+                </tr>
+                <tr>
+                    <td colspan="5" class="text-center h4 text-danger"> B. Tech ( ELECTRONICS SYSTEM ENGINEERING )</td>
+                </tr>
+            </table>
+            <table class="tbl">
+                <tr>
+                    <th style="width: 70%;" class="text-primary  text-center" colspan="2">SUBJECT NAME</th>
+                    <th style="width: 10%;" class="text-primary  text-center">SUBJECT CODE</th>
+                    <th style="width: 10%;" class="text-primary  text-center">SUBJECT CREDIT</th>
+                    <th style="width: 10%;" class="text-primary  text-center">GRADE POINTS</th>
+                </tr>
+                <tr class="b-none">
+                    <td class="b-none" colspan="2">Engineering Physics</td>
+                    <td class="b-none">1B1</td>
+                    <td class="b-none">04</td>
+                    <td class="b-none">4</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Engineering dRAWING</td>
+                    <td>1B2</td>
+                    <td>03</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Engineering Mathematics - I</td>
+                    <td>1B3</td>
+                    <td>04</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Electrical Science</td>
+                    <td>1B4</td>
+                    <td>02</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Communicative English</td>
+                    <td>1B5</td>
+                    <td>03</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Professional ethics</td>
+                    <td>1B5</td>
+                    <td>04</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Workshop</td>
+                    <td>1B5</td>
+                    <td>01</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td colspan="5" class="text-center h4 text-danger p-3"></td>
+                </tr>
+            </table>
+            <table class="tbl">
+                <tr>
+                    <td class="text-center  text-primary">SEMESTER GRADE POINT AVERAGE (SGPA)</td>
+                    <td class="text-center  text-primary">CUMULATIVE GRADE POINT AVERAGE (CGPA)</td>
+                </tr>
+                <tr>
+                    <td class="text-center h5">4.74</td>
+                    <td class="text-center h5">4.74</td>
+                </tr>
+            </table>
+            <table>
+                <tr>
+                    <td style="width:10%;" class="text-center text-primary">REMARKS</td>
+                    <td style="width:40%;" class="text-center"> Equivalent Percentage = 47.40%</td>
+                </tr>
+                <tr></tr>
+            </table>
+            <div class=" px-3 mt-5">
+                <p class="text-primary p pb-4">Prepared by :</p>
+                <p class="text-primary p pb-4">Verified by :</p>
+                <p class="text-primary p pb-4 text-right">Controller of Examinations</p>
+            </div>
+        </div>
+    </div>
+</div>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
